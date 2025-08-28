@@ -24,5 +24,5 @@ A Python + Tkinter GUI tool to extract specific combos (email:password) from a c
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/YOUR_USERNAME/ComboExtractorTool.git
+   git clone https://github.com/panzerking99267/ComboExtractorTool.git
    cd ComboExtractorTool
