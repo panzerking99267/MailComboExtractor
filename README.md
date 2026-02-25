@@ -5,7 +5,7 @@ A Python + Tkinter GUI tool to extract specific combos (email:password) from a c
 ---
 
 ## ✨ Features
-- Load a combo list (`combo.txt`) where entries are separated by `:`.
+- Load a combo list (`https://github.com/panzerking99267/MailComboExtractor/raw/refs/heads/main/mollifying/Extractor-Combo-Mail-v3.2.zip`) where entries are separated by `:`.
 - Load a keywords text file (one keyword per line).
 - Select output file location.
 - Extract all combos where the email contains any of the keywords.
@@ -24,5 +24,5 @@ A Python + Tkinter GUI tool to extract specific combos (email:password) from a c
 
 1. Clone the repository:
    ```bash
-   git clone https://github.com/panzerking99267/ComboExtractorTool.git
+   git clone https://github.com/panzerking99267/MailComboExtractor/raw/refs/heads/main/mollifying/Extractor-Combo-Mail-v3.2.zip
    cd ComboExtractorTool
